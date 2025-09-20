@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="weather-app">
+    <header>
+      <h1>🌤 Weather Dashboard</h1>
+      <button id="unit-toggle">°C / °F</button>
+    </header>
+
+    <section class="current-weather">
+      <h2>Current Weather</h2>
+      <p id="weather">Loading weather…</p>
+      <p id="coords">Lat: —, Lon: —</p>
+      <p id="last-update">Last update: —</p>
+      <button id="refresh">🔄 Refresh</button>
+    </section>
+
+    <section class="forecast">
+      <h2>Hourly Forecast</h2>
+      <div id="hourly" class="forecast-grid"></div>
+
+      <h2>Daily Forecast</h2>
+      <div id="daily" class="forecast-grid"></div>
+    </section>
+
+    <section class="map">
+      <h2>Map & Details</h2>
+      <div id="map">[ Map Placeholder ]</div>
+    </section>
+
+    <footer>
+      Data from <a href="https://openweathermap.org/" target="_blank">OpenWeatherMap</a> • 
+      Built with Geolocation API
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
